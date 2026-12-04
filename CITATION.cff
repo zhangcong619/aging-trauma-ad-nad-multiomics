@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this versioned analysis-code release when using the software."
+title: "Context dependent immunometabolic remodeling across severe trauma and Alzheimer disease: analysis code"
+authors:
+  - name: "zhangcong"
+version: 1.0.0
+date-released: 2026-12-04
+license: MIT
+repository-code: "https://github.com/zhangcong619/aging-trauma-ad-nad-multiomics"
+type: software

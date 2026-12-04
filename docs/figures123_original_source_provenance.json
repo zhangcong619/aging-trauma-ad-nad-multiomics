@@ -1,0 +1,159 @@
+[
+  {
+    "figure": "Figure1",
+    "panel": "A",
+    "original_source": "Result1_Global_Immunometabolic_Pathway_Discovery_v1.0.2.2.3/06_tables/Global_pathway_priority_context_v1.0.2.1.csv",
+    "fields": "priority_rank,pathway_name,min_q_rank_enrichment,min_q_ORA",
+    "selection": "All8pathways; display −log10(min q)",
+    "exists": true
+  },
+  {
+    "figure": "Figure1",
+    "panel": "B,C",
+    "original_source": "Result1_R_Analysis/02_COMBAT_metabolomics/COMBAT_metabolomics_LMM_contrasts.csv",
+    "fields": "feature_id,contrast,reference_timepoint,estimate,lower.CL,upper.CL,q_BH_global",
+    "selection": "Nicotinamide,L_Tryptophan,Kynurenine,N__Formylkynurenine; referenceField; excludeHC comparison",
+    "exists": true
+  },
+  {
+    "figure": "Figure1",
+    "panel": "D",
+    "original_source": "Result1_Global_Immunometabolic_Pathway_Discovery_v1.0.2.2.3/04_NAD_target_proteins/NAD_six_target_PAMPer_saved_contrasts.csv",
+    "fields": "target_gene,comparison_timepoint,estimate,lower.CL,upper.CL,q_BH_global",
+    "selection": "All12contrasts on native normalized scale",
+    "exists": true
+  },
+  {
+    "figure": "Figure1",
+    "panel": "D; original full models",
+    "original_source": "Result1_R_Analysis/04_PAMPer_proteomics/PAMPer_proteomics_LMM_contrasts.csv",
+    "fields": "feature_id,estimate,lower.CL,upper.CL,q_BH_global",
+    "selection": "Six targets; do not exponentiate estimates",
+    "exists": true
+  },
+  {
+    "figure": "FigureS1",
+    "panel": "A",
+    "original_source": "Result1_R_Analysis/01_input_validation/COMBAT_metabolomics_sample_counts_by_timepoint.csv",
+    "fields": "n_observations",
+    "selection": "Sum all timepoint categories=856",
+    "exists": true
+  },
+  {
+    "figure": "FigureS1",
+    "panel": "A",
+    "original_source": "Result1_R_Analysis/01_input_validation/PAMPer_proteomics_sample_counts_by_timepoint.csv",
+    "fields": "n_observations",
+    "selection": "Sum ED112+24h144+72h75=331",
+    "exists": true
+  },
+  {
+    "figure": "FigureS1",
+    "panel": "A,B",
+    "original_source": "Result1_Global_Immunometabolic_Pathway_Discovery_v1.0.2.1/01_input_validation/PAMPer_metabolomics_sample_structure_by_cohort_timepoint.csv",
+    "fields": "cohort,timepoint_label,n_samples",
+    "selection": "503total=196+144+144+2+17;486trauma",
+    "exists": true
+  },
+  {
+    "figure": "Figure2",
+    "panel": "A positive",
+    "original_source": "Result2_AD_Global_Metabolic_Remodeling/Stage2_3_MSV000096802_External_Peripheral_Validation_v1_1/01_POSITIVE_MODE/WELCH_AD_vs_HC.csv",
+    "fields": "feature,log2_difference,ci95_low,ci95_high,q_BH_global_3_contrasts",
+    "selection": "q_global<.05 yields7features",
+    "exists": true
+  },
+  {
+    "figure": "Figure2",
+    "panel": "A negative",
+    "original_source": "Result2_AD_Global_Metabolic_Remodeling/Stage2_3_MSV000096802_External_Peripheral_Validation_v1_1/02_NEGATIVE_MODE/WELCH_AD_vs_HC.csv",
+    "fields": "feature,log2_difference,ci95_low,ci95_high,q_BH_global_3_contrasts",
+    "selection": "q_global<.05 yields8features",
+    "exists": true
+  },
+  {
+    "figure": "Figure2",
+    "panel": "B",
+    "original_source": "Result2_AD_Global_Metabolic_Remodeling/Stage2_4_PR002628_Human_AD_Brain_Lipidomics_v1_1_1/01_FEATURE_LEVEL/WELCH_SymptomaticAD_vs_Control.csv",
+    "fields": "feature,n_group1,n_group0,log2_difference,ci95_low,ci95_high,q_BH_global_3_contrasts",
+    "selection": "LPE(22:6),147vs92",
+    "exists": true
+  },
+  {
+    "figure": "Figure2",
+    "panel": "C",
+    "original_source": "Result2_AD_Global_Metabolic_Remodeling/Stage1_2_DATA614_Clinical_Pathology_Association/08_TABLES/INTERACTION_ANALYSIS_SUMMARY.csv",
+    "fields": "marker,min_FDR_within_marker,min_FDR_global_4_markers",
+    "selection": "4markers; correct MMSEq.977691",
+    "exists": true
+  },
+  {
+    "figure": "Figure2",
+    "panel": "D",
+    "original_source": "Result2_AD_Global_Metabolic_Remodeling/Stage1_3_2_2_1_Raw_MS_Processing_and_NAD_Targeted_Recovery_v1_2_3_ADMODEL_REPAIR/24_HILIC_HIP_POS_DIFFERENTIAL_ANALYSIS_v1_0/04_NORMALIZATION_SENSITIVITY/NORMALIZATION_METHOD_SENSITIVITY_SUMMARY.csv",
+    "fields": "contrast,significant_overlap_FDR05",
+    "selection": "AD_vs_WT_7M=0;AD_vs_WT_22M=166;Genotype_by_Age_Interaction=11",
+    "exists": true
+  },
+  {
+    "figure": "FigureS2",
+    "panel": "A positive",
+    "original_source": "Result2_AD_Global_Metabolic_Remodeling/Stage2_3_MSV000096802_External_Peripheral_Validation_v1_1/03_CLASS_LEVEL/pos_CLASS/CLASS_SCORE_AD_vs_HC.csv",
+    "fields": "feature,log2_difference,ci95_low,ci95_high,q_BH_global_3_contrasts",
+    "selection": "q_global<.05; fields namedlog2_difference but represent standardized-class-score difference",
+    "exists": true
+  },
+  {
+    "figure": "FigureS2",
+    "panel": "A negative",
+    "original_source": "Result2_AD_Global_Metabolic_Remodeling/Stage2_3_MSV000096802_External_Peripheral_Validation_v1_1/03_CLASS_LEVEL/neg_CLASS/CLASS_SCORE_AD_vs_HC.csv",
+    "fields": "feature,log2_difference,ci95_low,ci95_high,q_BH_global_3_contrasts",
+    "selection": "q_global<.05; standardized-class-score scale",
+    "exists": true
+  },
+  {
+    "figure": "FigureS2",
+    "panel": "B",
+    "original_source": "Figure3/Stage3_5_Final_CrossDisease_Evidence_Synthesis_SourceWorkbook.xlsx",
+    "worksheet": "TgF_HILIC_Sensitivity",
+    "fields": "feature_id,compound,logFC_PQN,logFC_Median,adj.P.Val_PQN,adj.P.Val_Median",
+    "selection": "12candidate rows, noFDRsignificantfeature",
+    "exists": true
+  },
+  {
+    "figure": "Figure3",
+    "panel": "A",
+    "original_source": "Figure3/Stage3_5_Final_CrossDisease_Evidence_Synthesis_SourceWorkbook.xlsx",
+    "worksheet": "Module_Scores_Updated",
+    "fields": "module,score_strict,score_base,score_permissive,rank_base",
+    "selection": "5modules; scores reproduced from Evidence_Units_Updated",
+    "exists": true
+  },
+  {
+    "figure": "Figure3",
+    "panel": "B",
+    "original_source": "Figure3/Stage3_5_Final_CrossDisease_Evidence_Synthesis_SourceWorkbook.xlsx",
+    "worksheet": "Leave_One_Source_Out",
+    "fields": "omitted_source,module,internal_score_after_omission",
+    "selection": "M1_Salvage_NAM andM2_Trp_Kyn;6source omissions",
+    "exists": true
+  },
+  {
+    "figure": "FigureS3",
+    "panel": "A",
+    "original_source": "Figure3/Stage3_5_Final_CrossDisease_Evidence_Synthesis_SourceWorkbook.xlsx",
+    "worksheet": "Leave_One_Source_Out",
+    "fields": "omitted_source,module,internal_score_after_omission",
+    "selection": "All5modules×6source omissions",
+    "exists": true
+  },
+  {
+    "figure": "FigureS3",
+    "panel": "B",
+    "original_source": "Figure3/Stage3_5_Final_CrossDisease_Evidence_Synthesis_SourceWorkbook.xlsx",
+    "worksheet": "Evidence_Units_Updated",
+    "fields": "module,source_unit",
+    "selection": "Count rows bymodule: M2=5,M1=6,M0=4,M4=2,M3=2,total19",
+    "exists": true
+  }
+]

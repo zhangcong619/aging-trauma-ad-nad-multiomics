@@ -1,0 +1,22 @@
+# Private source data and execution products
+.Rhistory
+.RData
+.Rproj.user/
+.Renviron
+.env
+.env.*
+__pycache__/
+*.pyc
+renv/library/
+renv/staging/
+outputs/
+private/
+materialized/
+*.h5ad
+*.h5
+*.rds
+*.RDS
+*.mzML
+*.mzXML
+*.part
+*.log

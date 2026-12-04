@@ -1,0 +1,19 @@
+{
+  "title": "Context dependent immunometabolic remodeling across severe trauma and Alzheimer disease: analysis code",
+  "upload_type": "software",
+  "description": "Available R analysis scripts and corrected November30 manuscript figure sources for six-result trauma/Alzheimer multi-omics research. Includes provenance audit, dependency environment, public dataset manifest and explicit missing-source/end-to-end reproduction limits. No participant-level datasets are redistributed.",
+  "creators": [
+    {
+      "name": "zhangcong"
+    }
+  ],
+  "license": "MIT",
+  "version": "v1.0.0",
+  "keywords": [
+    "trauma",
+    "Alzheimer disease",
+    "NAD",
+    "multi-omics",
+    "reproducibility"
+  ]
+}

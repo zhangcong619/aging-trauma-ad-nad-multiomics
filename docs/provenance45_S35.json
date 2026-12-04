@@ -1,0 +1,102 @@
+[
+  {
+    "display": "Fig.4A",
+    "source_original_AD8_relative": "Result4_CellType_BrainRegion_Contextualization/Stage4_2_4_3_MethodAware_HIP_LEC_NAD_Neuropathology_Interaction_v1_0_1/02_METHOD_MATCHED_HIP_LEC_COHORT_FLOW.csv",
+    "source_display_archive_relative": "audit/figures/SourceData_Result45/Figure4A_donor_coverage.csv",
+    "row_selection": "All rows retained",
+    "rows": 12
+  },
+  {
+    "display": "Fig.4B,C; Fig.S4C",
+    "source_original_AD8_relative": "Result4_CellType_BrainRegion_Contextualization/Stage4_2_4_5_1_Leverage_Robust_Inference_Pathology_Decomposition_v1_0/10_GENE_ADJUSTED_PATHOLOGY_CATEGORY_MEANS.csv",
+    "source_display_archive_relative": "audit/figures/SourceData_Result45/Figure4BC_S4C_adjusted_gene_means.csv",
+    "row_selection": "HC3; TXNRD1 astrocyte CERAD, HAAO immune CERAD, NMNAT3 glutamatergic Braak; both thresholds",
+    "rows": 28
+  },
+  {
+    "display": "Fig.4D; Fig.S4A",
+    "source_original_AD8_relative": "Result4_CellType_BrainRegion_Contextualization/Stage4_2_4_5_1_Leverage_Robust_Inference_Pathology_Decomposition_v1_0/02_GENE_ROBUST_OMNIBUS_HC0_HC5.csv",
+    "source_display_archive_relative": "audit/figures/SourceData_Result45/Figure4D_S4A_gene_omnibus.csv",
+    "row_selection": "All rows retained",
+    "rows": 16992
+  },
+  {
+    "display": "Fig.S4A",
+    "source_original_AD8_relative": "Result4_CellType_BrainRegion_Contextualization/Stage4_2_4_5_1_Leverage_Robust_Inference_Pathology_Decomposition_v1_0/03_MODULE_ROBUST_OMNIBUS_HC0_HC5.csv",
+    "source_display_archive_relative": "audit/figures/SourceData_Result45/FigureS4A_module_omnibus.csv",
+    "row_selection": "All rows retained",
+    "rows": 1728
+  },
+  {
+    "display": "Fig.S4B",
+    "source_original_AD8_relative": "Result4_CellType_BrainRegion_Contextualization/Stage4_2_4_5_1_Leverage_Robust_Inference_Pathology_Decomposition_v1_0/14_TARGETED_LEAVE_ONE_FLAGGED_DONOR_OUT.csv",
+    "source_display_archive_relative": "audit/figures/SourceData_Result45/FigureS4B_targeted_donor_deletions.csv",
+    "row_selection": "MIN20 headline gene models, all 11 flagged-donor deletions per gene",
+    "rows": 22
+  },
+  {
+    "display": "Fig.S4D",
+    "source_original_AD8_relative": "Result4_CellType_BrainRegion_Contextualization/Stage4_2_4_5_1_Leverage_Robust_Inference_Pathology_Decomposition_v1_0/12_MODULE_ADJUSTED_PATHOLOGY_CATEGORY_MEANS.csv",
+    "source_display_archive_relative": "audit/figures/SourceData_Result45/FigureS4D_adjusted_module_means.csv",
+    "row_selection": "HC3 astrocyte NAD-consumption module CERAD, both thresholds",
+    "rows": 8
+  },
+  {
+    "display": "Fig.5A",
+    "source_original_AD8_relative": "Stage5_3_3_Final_Review_and_Figure5_Package_v1_0/Stage5_3_3_Final_Review_and_Figure5_v1_0/01_tables/Figure5A_Direction_Compartment_Evidence_Matrix_v1_0.csv",
+    "source_display_archive_relative": "audit/figures/SourceData_Result45/Figure5A_evidence_modalities.csv",
+    "row_selection": "All rows retained",
+    "rows": 63
+  },
+  {
+    "display": "Fig.5B",
+    "source_original_AD8_relative": "Submission_Rebuild_20261130/audit/Module_Scores_Exploratory.csv",
+    "source_display_archive_relative": "audit/figures/SourceData_Result45/Figure5B_five_evidence_branch_scores.csv",
+    "row_selection": "All rows retained",
+    "rows": 5,
+    "original_workbook_AD8_relative": "Stage5_3_3_Final_Review_and_Figure5_Package_v1_0/Stage5_3_3_Final_Review_and_Figure5_v1_0/02_workbook/Stage5_3_3_Publication_Ready_CrossDisease_Matrix_v1_2_0.xlsx",
+    "original_sheet": "Module_Scores_Exploratory",
+    "original_workbook_sha256": "6821f093857cc7ee227411d40f0ae96871e680e517f9b6fc8880527d6bd094f5"
+  },
+  {
+    "display": "Fig.5C",
+    "source_original_AD8_relative": "Stage5_4_CellType_CrossDisease_Convergence_v1_0/07_local_R_reproduction/02_HAAO_TXNRD1_PairedDonor_Data_R.csv",
+    "source_display_archive_relative": "audit/figures/SourceData_Result45/Figure5C_paired_donor_differences.csv",
+    "row_selection": "All rows retained",
+    "rows": 64
+  },
+  {
+    "display": "Fig.5C; Fig.S5C",
+    "source_original_AD8_relative": "Stage5_4_CellType_CrossDisease_Convergence_v1_0/07_local_R_reproduction/01_CrossCellType_DonorLevel_Associations_R.csv",
+    "source_display_archive_relative": "audit/figures/SourceData_Result45/FigureS5C_six_pair_correlations.csv",
+    "row_selection": "All rows retained",
+    "rows": 12
+  },
+  {
+    "display": "Fig.S5A",
+    "source_original_AD8_relative": "Submission_Rebuild_20261130/audit/Network_Node_Registry.csv",
+    "source_display_archive_relative": "audit/figures/SourceData_Result45/FigureS5A_typed_nodes.csv",
+    "row_selection": "All rows retained",
+    "rows": 194,
+    "original_workbook_AD8_relative": "Stage5_3_3_Final_Review_and_Figure5_Package_v1_0/Stage5_3_3_Final_Review_and_Figure5_v1_0/02_workbook/Stage5_3_3_Publication_Ready_CrossDisease_Matrix_v1_2_0.xlsx",
+    "original_sheet": "Network_Node_Registry",
+    "original_workbook_sha256": "6821f093857cc7ee227411d40f0ae96871e680e517f9b6fc8880527d6bd094f5"
+  },
+  {
+    "display": "Fig.S5B",
+    "source_original_AD8_relative": "Submission_Rebuild_20261130/audit/Network_Edge_Registry.csv",
+    "source_display_archive_relative": "audit/figures/SourceData_Result45/FigureS5B_typed_edges.csv",
+    "row_selection": "All rows retained",
+    "rows": 312,
+    "original_workbook_AD8_relative": "Stage5_3_3_Final_Review_and_Figure5_Package_v1_0/Stage5_3_3_Final_Review_and_Figure5_v1_0/02_workbook/Stage5_3_3_Publication_Ready_CrossDisease_Matrix_v1_2_0.xlsx",
+    "original_sheet": "Network_Edge_Registry",
+    "original_workbook_sha256": "6821f093857cc7ee227411d40f0ae96871e680e517f9b6fc8880527d6bd094f5"
+  },
+  {
+    "display": "Fig.S5D",
+    "source_original_AD8_relative": "Stage5_4_CellType_CrossDisease_Convergence_v1_0/07_local_R_reproduction/05_Result4_59Gene_Trauma_Proteomics_Strict_Coverage_R.csv",
+    "source_display_archive_relative": "audit/figures/SourceData_Result45/FigureS5D_protein_coverage.csv",
+    "row_selection": "All rows retained",
+    "rows": 59
+  }
+]
