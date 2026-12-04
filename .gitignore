@@ -20,3 +20,11 @@ materialized/
 *.mzXML
 *.part
 *.log
+
+# R-only release scope
+*.py
+data/frozen_summary/
+*.png
+*.pdf
+*.docx
+*.xlsx

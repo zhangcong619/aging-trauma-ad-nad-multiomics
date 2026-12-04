@@ -4,7 +4,7 @@ Target: the evidence-corrected November 30, 2026 manuscript, “Context dependen
 
 The inventory contains 340 loose R/R Markdown files, representing 272 distinct byte hashes. Of338 R files,337 parsed and one obsolete DATA614 v1.0 file failed. Both copies of the third-party COMBAT R Markdown passed after knitr extraction. ZIP member inventories were also inspected; a filename match alone was not accepted as proof of final status.
 
-The CSV records every loose script plus selected Python dependencies. Selection follows frozen manuscript source paths, completed logs and downstream dependencies. Version suffixes are supporting evidence only. The exact I/O code lines are retained in SCRIPT_IO_MANIFEST.json. These are static declarations, not proof every optional branch executed.
+The CSV records every loose R/Rmd script and the exclusion of non-R sources. Only the 75 selected R analysis/dependency sources are published; the shared R materializer is a packaging utility, not an original analysis. Selection follows frozen manuscript source paths, completed logs and downstream dependencies. Version suffixes are supporting evidence only. The exact I/O code lines are retained in SCRIPT_IO_MANIFEST.json. These are static declarations, not proof every optional branch executed.
 
 ## Selection decisions
 
@@ -105,11 +105,3 @@ No raw-MS peak detection, all-feature mixed-model fitting or single-cell reproce
 | 2 | HILIC scan mapping | `HILIC_HIP_POS_SCAN_HEADER_AUDIT_v1.0.1.R` | dependency |
 | 2 | HILIC corrected QC | `HILIC_HIP_POS_DUPLICATE_MZ_HETEROGENEITY_AUDIT_v1.2.1.1.R` | dependency |
 | 2 | HILIC targeted membership | `HILIC_HIP_POS_TARGETED_MULTIPEAK_UNASSIGNED_AUDIT_v1.2.R` | dependency |
-| 3 | November30 presentation | `Submission_Rebuild_20261130/audit/plot_figures123.py` | final_presentation |
-| 5 | November30 presentation | `Submission_Rebuild_20261130/audit/build_figures45.py` | final_presentation |
-| 6 | November30 presentation | `Submission_Rebuild_20261130/audit/draw_result6_figures.py` | final_presentation |
-| 6 | November30 presentation | `Submission_Rebuild_20261130/audit/build_result6_audit.py` | final_presentation |
-| 3 | November30 presentation | `Submission_Rebuild_20261130/audit/build_tables123.py` | final_presentation |
-| 5 | November30 presentation | `Submission_Rebuild_20261130/audit/finalize45.py` | final_presentation |
-| 1 | Stage1 preprocessing | `stage1/02_scripts/01_freeze_and_parse.py` | dependency |
-| 1 | Stage1 preprocessing | `stage1/02_scripts/03_annotation.py` | dependency |

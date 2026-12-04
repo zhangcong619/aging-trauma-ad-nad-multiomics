@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "Please cite this versioned analysis-code release when using the software."
-title: "Context dependent immunometabolic remodeling across severe trauma and Alzheimer disease: analysis code"
+title: "Context dependent immunometabolic remodeling across severe trauma and Alzheimer disease: R analysis code"
 authors:
   - name: "zhangcong"
 version: 1.0.0

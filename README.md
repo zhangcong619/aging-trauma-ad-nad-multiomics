@@ -1,48 +1,50 @@
 # Context dependent immunometabolic remodeling across severe trauma and Alzheimer disease
 
-Analysis code supporting the evidence-corrected November30,2026 manuscript. The repository preserves available final analyses, necessary historical dependencies and the Python sources used for the corrected figures. It examines trauma and Alzheimer-associated molecular changes across assays, compartments, cell populations and age contexts without assuming a shared NAD deficit or a causal trauma-to-Alzheimer pathway.
+R analysis code supporting the evidence-corrected November 30, 2026 manuscript. The release contains 75 selected R analysis/dependency sources and one R path-configuration utility, with the version audit, execution instructions, environment metadata and MIT license. Python code, datasets, derived summary inputs and manuscript figure files are excluded at the author's request.
 
-**Reproducibility scope:** all12 final figures were locally replayed byte-for-byte from frozen inputs. Several upstream source stages are missing, and participant-level inputs are not redistributed. This is a documented code release, not a certified end-to-end reproduction from public raw data. Read [the version audit](docs/SCRIPT_VERSION_AUDIT.md) and [reproducibility guide](docs/REPRODUCIBILITY_GUIDE.md) before running analyses.
+**Reproducibility scope:** this release preserves available R sources with documented dependencies and gaps. It does not provide the complete manuscript production workflow. Final November 30 figures were produced with Python outside this release. Some upstream generators are missing and the exact saved source of the historical primary Result 1 run is uncertified. See the [version audit](docs/SCRIPT_VERSION_AUDIT.md) and [reproducibility guide](docs/REPRODUCIBILITY_GUIDE.md).
 
 ## Analytical scope
 
 | Result | Scope |
 |---|---|
-|1|COMBAT/PAMPer trauma immunometabolic remodeling and pathway context|
-|2|AD peripheral/brain lipid and unresolved-metabolomic evidence; TgF344-AD raw-MS context|
-|3|Descriptive cross-disease evidence integration; five evidence branches|
-|4|SEA-AD donor-level, method-matched HIP–LEC gene/module associations|
-|5|Evidence-annotated NAD-related graph, assay coverage and exploratory cross-cell/cohort comparisons|
-|6|Mouse aging MS1 candidates and human age/age-interaction analyses|
+| 1 | COMBAT/PAMPer trauma immunometabolic remodeling and pathway context |
+| 2 | AD peripheral/brain lipid and unresolved-metabolomic evidence; TgF344-AD raw-MS context |
+| 3 | Descriptive cross-disease evidence integration; five evidence branches |
+| 4 | SEA-AD donor-level, method-matched HIP–LEC gene/module associations |
+| 5 | Evidence-annotated NAD-related graph, assay coverage and exploratory cross-cell/cohort comparisons |
+| 6 | Mouse aging MS1 candidates and human age/age-interaction analyses |
 
-## Repository
+## Repository and environment
 
-`scripts/Result1_Trauma` through `scripts/Result6_Aging` contain75 selected R scripts and8 original Python sources. `scripts/shared` provides path materialization, aggregate figure replay and supplement-table export. `docs` holds version decisions, source checksums, the dataset manifest, execution order, package versions and limitations. `data/frozen_summary` contains17 curated aggregate inputs; no raw or processed participant matrices are included.
+`scripts/Result1_Trauma` through `scripts/Result6_Aging` contain the selected R sources; `scripts/shared/materialize.R` configures paths without executing analyses. Required upstream scripts are retained even where their version number is lower than a downstream script; they are identified as dependencies, not competing final analyses. `docs` records version decisions, SHA-256 checksums, dataset accessions, execution order and limitations. `data/README.md` explains source-data access; no data files are included.
 
-## Environment and execution
+R 4.6.1 and Bioconductor 3.23 were verified. [Package versions](docs/dependency_versions.csv), [software details](docs/SOFTWARE_ENVIRONMENT.md) and `renv.lock` record the actual packaging environment, including 188 installed direct/transitive dependencies. Preserve the seeds, module definitions, filtering rules and BH families in the scripts.
 
-R4.6.1 and Bioconductor3.23 were verified. [Package versions](docs/dependency_versions.csv), [software details](docs/SOFTWARE_ENVIRONMENT.md) and `renv.lock` record the actual packaging environment. Preserve all seeds in the scripts. Do not replace frozen module definitions, filtering rules or BH families with contemporary defaults.
+## Setup and execution
 
-Follow [execution order](docs/EXECUTION_ORDER.md). First materialize historical path templates into a new private directory; the command does not run analyses:
+From the repository root, create a new private source tree (this command does not run analyses):
 
 ```text
-python scripts/shared/materialize.py --root /path/to/new-private-analysis --abc-atlas-root /path/to/abc-atlas
+Rscript scripts/shared/materialize.R --root /path/to/new-private-analysis --abc-atlas-root /path/to/abc-atlas
 ```
 
-Download datasets through [DATASET_MANIFEST.csv](docs/DATASET_MANIFEST.csv) and [access instructions](docs/DATA_ACCESS_INSTRUCTIONS.md). Sources include Dryad COMBAT, Mendeley PAMPer, CORA DATA614, MassIVE MSV000096802/MSV000097345/MSV000087933, Workbench PR002628, GEO GSE11375/GSE162806/GSE125050/GSE157827/GSE138852/GSE64711 and Allen SEA-AD.
+Follow the [execution order](docs/EXECUTION_ORDER.md) and exact I/O declarations in the audit. Obtain required inputs through [DATASET_MANIFEST.csv](docs/DATASET_MANIFEST.csv) and [access instructions](docs/DATA_ACCESS_INSTRUCTIONS.md). Sources include Dryad COMBAT, Mendeley PAMPer, CORA DATA614, MassIVE MSV000096802/MSV000097345/MSV000087933, Workbench PR002628, GEO GSE11375/GSE162806/GSE125050/GSE157827/GSE138852/GSE64711 and Allen SEA-AD. Several branches require author-frozen files that are not reconstructed by the available sources.
 
-Expected outputs include model/contrast tables, sensitivity and coverage audits, evidence registries and manuscript figures. To replay Figures1–3/S1–S3 using public summaries or export the35 final supplementary tables, follow [figure/table instructions](docs/FIGURE_TABLE_GENERATION.md). Figures5C and6B need donor data obtained privately from the original sources. [Validation results](docs/VALIDATION_REPORT.md) distinguish syntax/path checks, figure replay and unperformed full analyses.
+Expected R outputs include model/contrast tables, sensitivity and coverage audits, evidence registries and historical analysis plots. [Figure/table documentation](docs/FIGURE_TABLE_GENERATION.md) distinguishes those outputs from the final manuscript presentation, which is outside this R-only archive. [Validation results](docs/VALIDATION_REPORT.md) distinguish syntax/path checks and local frozen-output checks from unperformed full analyses.
 
 ## Evidence boundaries
 
-GSE125050/GSE157827 are exploratory resources. GSE138852 did not support donor-level validation because donor allocation was unresolved. GSE64711 supports metadata/linkage feasibility only. COMBAT/PAMPer age-to-subject linkage was not certified. Literature-derived observations are not new participant-level analyses. Native protein effects, standardized lipid-class differences and MS1 candidate signals retain their distinct interpretations.
+GSE125050/GSE157827 are exploratory resources. GSE138852 did not support donor-level validation because donor allocation was unresolved. GSE64711 supports metadata/linkage feasibility only. COMBAT/PAMPer age-to-subject linkage was not certified. Literature-derived observations are not new participant-level analyses. Native protein effects, standardized lipid-class differences and MS1 candidate signals retain their distinct interpretations; the study does not establish a shared NAD deficit or a causal trauma-to-Alzheimer pathway.
 
 ## License and citation
 
-Code is licensed under [MIT](LICENSE), copyright2026 zhangcong. Source datasets and upstream third-party code retain their original terms. See [CITATION.cff](CITATION.cff).
+Code is licensed under [MIT](LICENSE), copyright 2026 zhangcong. Source datasets and upstream third-party code retain their original terms. See [CITATION.cff](CITATION.cff).
 
 ## Release and archive
 
 Repository: https://github.com/zhangcong619/aging-trauma-ad-nad-multiomics
 
-Version: [v1.0.0](https://github.com/zhangcong619/aging-trauma-ad-nad-multiomics/releases/tag/v1.0.0). Zenodo will archive the immutable tagged release through the authorized integration. The actual version and concept DOIs will be added to this section after public verification; no DOI is preassigned here. Subsequent DOI bookkeeping on main does not move the release tag.
+Version: [v1.0.0](https://github.com/zhangcong619/aging-trauma-ad-nad-multiomics/releases/tag/v1.0.0). The version and concept DOIs will be added after public Zenodo verification. DOI bookkeeping on main will not move the release tag.
+
+The R-only restriction applies to this release snapshot and current main. Earlier pre-release Git commits contained Python sources and aggregate summaries; those commits remain in history under the no-history-rewrite policy. They are not part of the v1.0.0 release archive.

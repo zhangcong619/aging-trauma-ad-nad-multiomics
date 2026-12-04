@@ -1,7 +1,7 @@
 {
-  "title": "Context dependent immunometabolic remodeling across severe trauma and Alzheimer disease: analysis code",
+  "title": "Context dependent immunometabolic remodeling across severe trauma and Alzheimer disease: R analysis code",
   "upload_type": "software",
-  "description": "Available R analysis scripts and corrected November30 manuscript figure sources for six-result trauma/Alzheimer multi-omics research. Includes provenance audit, dependency environment, public dataset manifest and explicit missing-source/end-to-end reproduction limits. No participant-level datasets are redistributed.",
+  "description": "Selected R analysis/dependency scripts supporting the corrected November 30, 2026 six-Result trauma/Alzheimer manuscript, with a shared R path utility, provenance audit, dependency environment and public dataset manifest. R code only: no Python scripts, datasets, aggregate summary inputs or final manuscript figures. Missing upstream generators, incomplete historical Result 1 source authentication and non-R presentation dependencies preclude a complete raw-to-manuscript reproduction claim.",
   "creators": [
     {
       "name": "zhangcong"
