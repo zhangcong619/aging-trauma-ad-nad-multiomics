@@ -45,6 +45,12 @@ Code is licensed under [MIT](LICENSE), copyright 2026 zhangcong. Source datasets
 
 Repository: https://github.com/zhangcong619/aging-trauma-ad-nad-multiomics
 
-Version: [v1.0.0](https://github.com/zhangcong619/aging-trauma-ad-nad-multiomics/releases/tag/v1.0.0). The version and concept DOIs will be added after public Zenodo verification. DOI bookkeeping on main will not move the release tag.
+Version: [v1.0.0](https://github.com/zhangcong619/aging-trauma-ad-nad-multiomics/releases/tag/v1.0.0).
+
+- Version DOI (cite this release): https://doi.org/10.5281/zenodo.24811579
+- Concept DOI (all versions): https://doi.org/10.5281/zenodo.24811578
+- Archived commit: `1573d102184b6e4828e2b918fdd9b70dec9580dc`
+
+Both DOIs and the archive were verified through unauthenticated public access on December 4, 2026. All 101 archive files match the exact GitHub release commit byte-for-byte. See [archive verification](docs/ARCHIVE_VERIFICATION.md). This DOI bookkeeping update on main does not modify the archived tag; `docs/RELEASE_FILE_SHA256.csv` describes the release snapshot, not later main documentation.
 
 The R-only restriction applies to this release snapshot and current main. Earlier pre-release Git commits contained Python sources and aggregate summaries; those commits remain in history under the no-history-rewrite policy. They are not part of the v1.0.0 release archive.
